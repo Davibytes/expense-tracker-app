@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "ExpenseTracker",
+    "slug": "expensetracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0D1117"
+      },
+      "minSdkVersion": 26
+    },
+    "platforms": ["android", "ios"]
+  }
+}
